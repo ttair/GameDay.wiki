@@ -1,5 +1,9 @@
-<ul>
-<li>
+<p style="font-weight: 400;"><strong>Formato</strong></p>
+<p style="font-weight: 400;"><strong>As equipes ser&atilde;o dividas em dois grupos que ser&atilde;o sorteados pelos organizadores, a equipe que estiver na primeira coloca&ccedil;&atilde;o no seu respectivo grupo ir&aacute; avan&ccedil;ar para a final.</strong></p>
+<p style="font-weight: 400;">&nbsp;</p>
+<p style="font-weight: 400;"><strong><br /></strong><strong>Calend&aacute;rio</strong></p>
+<p style="font-weight: 400;"><strong>O evento ir&aacute; ocorrer no dia 24/10/2019 durante o turno da tarde, previsto o inicio a parti das 13:30, sendo que os competidores ir&atilde;o ter que chegar 20 minutos antes do hor&aacute;rio previsto para realiza&ccedil;&atilde;o do check-in.</strong></p>
+<p style="font-weight: 400;">&nbsp;</p>
 <p style="font-weight: 400;"><strong>1.2 Conduta dos Jogadores</strong></p>
 <p style="font-weight: 400;"><strong>1.2.1 Trapa&ccedil;as por meio de hacks</strong></p>
 <p style="font-weight: 400;">Qualquer altera&ccedil;&atilde;o no cliente do CS:GO que n&atilde;o &eacute; autorizada pela Valve e/ou caracteriza trapa&ccedil;a &eacute; estritamente proibido e acarreta na desclassifica&ccedil;&atilde;o da equipe</p>
@@ -29,7 +33,7 @@
 <p style="font-weight: 400;">Infra&ccedil;&otilde;es repetidas ou graves (abusos, hack, entre outros) est&atilde;o sujeitas a escala&ccedil;&atilde;o de penalidades, at&eacute; mesmo incluindo ou n&atilde;o a desclassifica&ccedil;&atilde;o de eventos futuros e/ou banimento do evento. &Eacute; importante notar que penalidades n&atilde;o t&ecirc;m ordem de grandeza definida. A crit&eacute;rio dos organizadores, um jogador pode ser desclassificado por uma primeira ofensa se a a&ccedil;&atilde;o do jogador for o suficiente para uma desclassifica&ccedil;&atilde;o.</p>
 <p style="font-weight: 400;"><strong>1.6 Direito de Publica&ccedil;&atilde;o</strong></p>
 <p style="font-weight: 400;">Ao se inscrever no campeonato, os participantes concordam em ceder, neste ato, os direitos de uso de sua imagem e da equipe que representam para a GN, em banners, pe&ccedil;as publicit&aacute;rias, comunica&ccedil;&otilde;es em m&iacute;dias em redes sociais, e-mail marketing, streaming ao vivo, replays e eventuais a&ccedil;&otilde;es relacionadas a promover o campeonato.<br /><br />A organiza&ccedil;&atilde;o do torneio ter&aacute; todos os direitos de publicar e declarar que um membro da equipe foi penalizado. Qualquer membro da equipe ou time poder&aacute; ser citado nessas declara&ccedil;&otilde;es, renunciando assim a qualquer direito de a&ccedil;&atilde;o judicial contra a GNCup ou qualquer um dos patrocinadores, e/ou seus parceiros, subsidi&aacute;rios, afiliados, funcion&aacute;rios, agentes ou contratados.</p>
-</li>
+<ul>
 <li>
 <p style="font-weight: 400;"><strong>Regras de Jogo</strong></p>
 <p style="font-weight: 400;"><strong>2.1</strong>&nbsp;Modo de Jogo: Competitivo 2v2, com tempos de 1min55s e 40s para rodada e bomba, respectivamente;</p>
