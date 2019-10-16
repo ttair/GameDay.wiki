@@ -2,7 +2,7 @@
 <li>
 <p style="font-weight: 400;"><strong>1.2 Conduta dos Jogadores</strong></p>
 <p style="font-weight: 400;"><strong>1.2.1 Trapa&ccedil;as por meio de hacks</strong></p>
-<p style="font-weight: 400;">Qualquer altera&ccedil;&atilde;o no cliente do CS:GO que n&atilde;o &eacute; autorizada pela Valve e/ou caracteriza trapa&ccedil;a &eacute; estritamente proibido e acarreta na desclassifica&ccedil;&atilde;o d</p>
+<p style="font-weight: 400;">Qualquer altera&ccedil;&atilde;o no cliente do CS:GO que n&atilde;o &eacute; autorizada pela Valve e/ou caracteriza trapa&ccedil;a &eacute; estritamente proibido e acarreta na desclassifica&ccedil;&atilde;o da equipe</p>
 <p style="font-weight: 400;"><strong>1.2.2 Profana&ccedil;&atilde;o e Hate Speech</strong></p>
 <p style="font-weight: 400;">Os membros de equipes n&atilde;o poder&atilde;o usar linguagem obscena, vulgar, nem mesmo de insultos, amea&ccedil;as, abusos, cal&uacute;nia, difama&ccedil;&atilde;o ou portar-se de qualquer maneira ofensiva ou repreens&iacute;vel, nem promover ou incitar &oacute;dio ou conduta discriminat&oacute;ria dentro ou perto da &aacute;rea de partida em qualquer momento, seja via jogo ou via verbal. A&ccedil;&otilde;es que desrespeitem as clausulas de boa conduta e conviv&ecirc;ncia entre jogadores &nbsp;e ser&atilde;o julgadas pelo comit&ecirc; organizador e s&atilde;o pass&iacute;veis de puni&ccedil;&atilde;o para o(s) time(s) envolvido(s).</p>
 <p style="font-weight: 400;"><strong>1.2.3 Comportamento Disruptivo/Insultos</strong></p>
