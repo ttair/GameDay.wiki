@@ -71,3 +71,10 @@
 <p style="font-weight: 400;">Ao se inscrever no torneio, a equipe est&aacute; inteiramente de acordo com as regras e dever&aacute; cumpri-las conforme foram determinadas pela organiza&ccedil;&atilde;o do torneio, sem direito a reclama&ccedil;&atilde;o futura.</p>
 </li>
 </ul>
+
+<ul>
+<li>
+<p style="font-weight: 400;"><strong>5.0.0 Decis&otilde;es Finais</strong></p>
+<p style="font-weight: 400;">Todas as decis&otilde;es a respeito da interpreta&ccedil;&atilde;o das regras, elegibilidade de jogadores, cronograma do evento e penalidades por mau comportamento dependem apenas das decis&otilde;es da organiza&ccedil;&atilde;o, que s&atilde;o finais. As decis&otilde;es da organiza&ccedil;&atilde;o, em respeito a essas regras, n&atilde;o podem ser objeto de recurso e n&atilde;o dar&atilde;o origem a qualquer reclama&ccedil;&atilde;o por danos monet&aacute;rios ou qualquer outra medida legal.</p>
+</li>
+</ul>
