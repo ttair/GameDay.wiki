@@ -1,9 +1,11 @@
+<p style="font-weight: 400;"><strong>Especifica&ccedil;&otilde;es</strong></p>
+<p style="font-weight: 400; text-align: left;">&nbsp;</p>
+<p><strong>Modo de Jogo: Competitivo 2vs2, com tempos de 1min55s e 40s para rodada e bomba, respectivamente;</strong><br /><strong>Pontua&ccedil;&atilde;o: Vit&oacute;ria - 3 pontos; Empate - 1 ponto; Derrota - 0 pontos;</strong><br /><strong>Mapas: Grupo da Campanha Ativa.</strong></p>
+<p><strong>Jogadores deveram trazer seus perif&eacute;ricos (mouse, teclado, headset...)</strong></p>
 <p style="font-weight: 400;"><strong>Formato</strong></p>
 <p style="font-weight: 400;"><strong>As equipes ser&atilde;o dividas em dois grupos que ser&atilde;o sorteados pelos organizadores, a equipe que estiver na primeira coloca&ccedil;&atilde;o no seu respectivo grupo ir&aacute; avan&ccedil;ar para a final.</strong></p>
-<p style="font-weight: 400;">&nbsp;</p>
 <p style="font-weight: 400;"><strong><br /></strong><strong>Calend&aacute;rio</strong></p>
 <p style="font-weight: 400;"><strong>O evento ir&aacute; ocorrer no dia 24/10/2019 durante o turno da tarde, previsto o inicio a parti das 13:30, sendo que os competidores ir&atilde;o ter que chegar 20 minutos antes do hor&aacute;rio previsto para realiza&ccedil;&atilde;o do check-in.</strong></p>
-<p style="font-weight: 400;">&nbsp;</p>
 <p style="font-weight: 400;"><strong>1.2 Conduta dos Jogadores</strong></p>
 <p style="font-weight: 400;"><strong>1.2.1 Trapa&ccedil;as por meio de hacks</strong></p>
 <p style="font-weight: 400;">Qualquer altera&ccedil;&atilde;o no cliente do CS:GO que n&atilde;o &eacute; autorizada pela Valve e/ou caracteriza trapa&ccedil;a &eacute; estritamente proibido e acarreta na desclassifica&ccedil;&atilde;o da equipe</p>
