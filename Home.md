@@ -32,7 +32,7 @@
 
 <blockquote align="center">“Monte sua dupla e... BORA JOGAR”!</blockquote>
  
-### :warning: Prepare-se! 
+### :spiral_notepad: Prepare-se! 
 - `Modo de Jogo`: **Competitivo 2 x 2**;
 - `Tempos da partida`: **1' 55s** por rodada e **40s** a bomba;
 - `Periféricos`: **Aconselhamos** os jogadores trazerem os seus periféricos _(mouse, teclado e headset)_;
@@ -43,7 +43,7 @@
 
 - `Mapas`: Grupo da Campanha Ativa.
 
-### _AVISO: Os competidores obrigatoriamente deve ter uma conta em seu nome cadastrada na steam_
+::warning: _AVISO: Os competidores obrigatoriamente deve ter uma conta em seu nome cadastrada na steam_
 
 Formato
 As equipes serão dividas em dois grupos que serão sorteados pelos organizadores, a equipe que estiver na primeira colocação no seu respectivo grupo irá avançar para a final.
