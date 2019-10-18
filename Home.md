@@ -32,15 +32,20 @@
 
 <blockquote align="center">“Monte sua dupla e... BORA JOGAR”!</blockquote>
  
-
+### :warning: Prepare-se! 
 - `Modo de Jogo`: **Competitivo 2 x 2**;
 - `Tempos da partida`: **1' 55s** por rodada e **40s** a bomba;
 - `Periféricos`: **Aconselhamos** os jogadores trazerem os seus periféricos _(mouse, teclado e headset)_;
+- `Pontuação`: 
+<blockquote align="right">
+  Vitória - 3 pontos;
+  Empate - 1 ponto; 
+  Derrota - 0 pontos;
+</blockquote>
 
  
-Modo de Jogo: Competitivo 2vs2, com tempos de 1min55s e 40s para rodada e bomba, respectivamente;
-Jogadores deveram trazer seus periféricos (mouse, teclado, headset...)
-Pontuação: Vitória - 3 pontos; Empate - 1 ponto; Derrota - 0 pontos;
+ 
+Pontuação: Vitória - 3 pontos; 
 Mapas: Grupo da Campanha Ativa.
 Os competidores obrigatoriamente deve ter uma conta em seu nome cadastrada na steam
 
