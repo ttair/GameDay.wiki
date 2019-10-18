@@ -1,5 +1,5 @@
 <h1 align="center">
-    <img alt="GoStack" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/julio/logo.PNG" width="200px" />
+    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/julio/logo.PNG" width="200px" />
 </h1>
 
 <h3 align="center">
