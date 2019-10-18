@@ -37,17 +37,13 @@
 - `Tempos da partida`: **1' 55s** por rodada e **40s** a bomba;
 - `Periféricos`: **Aconselhamos** os jogadores trazerem os seus periféricos _(mouse, teclado e headset)_;
 - `Pontuação`: 
-<blockquote align="right">
-  Vitória - 3 pontos;
-  Empate - 1 ponto; 
-  Derrota - 0 pontos;
-</blockquote>
+  * **Vitória** - 3 pontos;
+  * **Empate** - 1 pontos;
+  * **Derrota** - 0 pontos;
 
- 
- 
-Pontuação: Vitória - 3 pontos; 
-Mapas: Grupo da Campanha Ativa.
-Os competidores obrigatoriamente deve ter uma conta em seu nome cadastrada na steam
+- `Mapas`: Grupo da Campanha Ativa.
+
+### _AVISO: Os competidores obrigatoriamente deve ter uma conta em seu nome cadastrada na steam_
 
 Formato
 As equipes serão dividas em dois grupos que serão sorteados pelos organizadores, a equipe que estiver na primeira colocação no seu respectivo grupo irá avançar para a final.
