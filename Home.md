@@ -11,7 +11,7 @@
 <p align="center">
   <img alt="GitHub language count" src="https://img.shields.io/github/languages/count/ttair/gameDay?color=%2304D361">
 
-  <a href="https://rocketseat.com.br">
+  <a href="https://www.instagram.com/gamettair/">
     <img alt="Made by Rocketseat" src="https://img.shields.io/badge/made%20by-TTAir Research Group-%2304D361">
   </a>
 
