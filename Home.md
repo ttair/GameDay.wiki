@@ -44,8 +44,14 @@
 - `Mapas`: Grupo da Campanha Ativa.
 - `Formato`: As equipes serão dividas em dois grupos que serão sorteados pelos organizadores, a equipe que estiver na primeira colocação no seu respectivo grupo irá avançar para a final.
 
-### Data
+### :calendar: Data
 
 O evento irá ocorrer às 13:30 PM do dia 24/10/2019.Os competidores deverão chegar com 30 minutos antes do horário previsto para realização do check-in e preparativos iniciais.
 
-::warning: ## _AVISO: Os competidores obrigatoriamente deve ter uma conta em seu nome cadastrada na steam_
+ 
+
+:warning: ## _AVISO: Os competidores obrigatoriamente deve ter uma conta em seu nome cadastrada na steam_
+
+
+:memo: Esse projeto está sob a licença MIT. Veja o arquivo LICENSE para mais detalhes.
+
