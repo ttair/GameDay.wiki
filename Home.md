@@ -5,5 +5,10 @@
 
 
 
+***
+## Regras
+[Regras do Campeonato](https://github.com/ttair/GameDay/wiki/Regras-e-conduta)
 
-### Apoio: Instituto federal de Sergipe - Campus Socorro
+## Material de Divulgação 
+
+_### Apoio: Instituto federal de Sergipe - Campus Socorro_
