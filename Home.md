@@ -33,8 +33,11 @@
 <blockquote align="center">“Monte sua dupla e... BORA JOGAR”!</blockquote>
  
 
-- `Modo de Jogo`: Conpetitivo 2 x 2
-- `Tempo por partida`: _1' 55s (Um minuto e cinquenta e cinco segundos)_
+- `Modo de Jogo`: **Competitivo 2 x 2**;
+- `Tempos da partida`: **1' 55s** por rodada e **40s** a bomba;
+- `Periféricos`: **Aconselhamos** os jogadores trazerem os seus periféricos _(mouse, teclado e headset)_;
+
+ 
 Modo de Jogo: Competitivo 2vs2, com tempos de 1min55s e 40s para rodada e bomba, respectivamente;
 Jogadores deveram trazer seus periféricos (mouse, teclado, headset...)
 Pontuação: Vitória - 3 pontos; Empate - 1 ponto; Derrota - 0 pontos;
