@@ -28,9 +28,22 @@
   <a href="#memo-licença">Licença</a>
 </p>
 
-## :video_game: Sobre o Evento
+## :video_game: Sobre o Evento 
 
-Crie uma aplicação para armazenar projetos e suas tarefas do zero utilizando [Express](https://expressjs.com/pt-br/).
+<blockquote align="center">“Monte sua dupla e... BORA JOGAR”!</blockquote>
+ 
+
+- `Modo de Jogo`: Conpetitivo 2 x 2
+- `Modo de Jogo`: Conpetitivo 2 x 2
+Modo de Jogo: Competitivo 2vs2, com tempos de 1min55s e 40s para rodada e bomba, respectivamente;
+Jogadores deveram trazer seus periféricos (mouse, teclado, headset...)
+Pontuação: Vitória - 3 pontos; Empate - 1 ponto; Derrota - 0 pontos;
+Mapas: Grupo da Campanha Ativa.
+Os competidores obrigatoriamente deve ter uma conta em seu nome cadastrada na steam
+
+Formato
+As equipes serão dividas em dois grupos que serão sorteados pelos organizadores, a equipe que estiver na primeira colocação no seu respectivo grupo irá avançar para a final.
+
 
 ### Rotas
 
