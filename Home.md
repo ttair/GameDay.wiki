@@ -42,16 +42,10 @@
   * **Derrota** - 0 pontos;
 
 - `Mapas`: Grupo da Campanha Ativa.
+- `Formato`: As equipes serão dividas em dois grupos que serão sorteados pelos organizadores, a equipe que estiver na primeira colocação no seu respectivo grupo irá avançar para a final.
 
-::warning: _AVISO: Os competidores obrigatoriamente deve ter uma conta em seu nome cadastrada na steam_
+### Data
 
-Formato
-As equipes serão dividas em dois grupos que serão sorteados pelos organizadores, a equipe que estiver na primeira colocação no seu respectivo grupo irá avançar para a final.
+O evento irá ocorrer às 13:30 PM do dia 24/10/2019.Os competidores deverão chegar com 30 minutos antes do horário previsto para realização do check-in e preparativos iniciais.
 
-
-### Rotas
-
-- `POST /projects`: A rota deve receber `id` e `title` dentro do corpo e cadastrar um novo projeto dentro de um array no seguinte formato: `{ id: "1", title: 'Novo projeto', tasks: [] }`; Certifique-se de enviar tanto o ID quanto o título do projeto no formato string com aspas duplas.
-
-
-https://github.com/ttair/GameDay/wiki/Regras-e-conduta
+::warning: ## _AVISO: Os competidores obrigatoriamente deve ter uma conta em seu nome cadastrada na steam_
