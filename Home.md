@@ -55,6 +55,7 @@ O evento irá ocorrer às 13:30 PM do dia 24/10/2019.Os competidores deverão ch
 ### :warning: _AVISOS: 
 
 - `Conta na Steam`: Os competidores obrigatoriamente devão ter uma conta em seu nome cadastrada na steam_
+- `Regras de Conduta`: Harmonia e respeito são as palávras chave! Leia as [REGRAS DE CONDUTA](https://github.com/ttair/GameDay/wiki/Regras-e-conduta) 
 
 Ao participar do evento você estará de acordo com as regras estabelecidas! Para colaborar para um EXCELENTE EVENTO Leiam as 
 [REGRAS DE CONDUTA](https://github.com/ttair/GameDay/wiki/Regras-e-conduta) . Ajude-nos a fazer uma festa #bilubiluzinha com fuidez, paz e sem aborrecimentos.
