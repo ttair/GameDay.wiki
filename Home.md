@@ -3,7 +3,7 @@
 </h1>
 
 <h3 align="center">
-  TTAir Season! - A ideia é aprender redes de computadores e ... JOGAR!
+  TTAir Season! - A ideia é aprender redes de computadores e ... BORA JOGAR!
 </h3>
 
 <blockquote align="center">“Sua única limitação é você mesmo”!</blockquote>
@@ -12,7 +12,7 @@
   <img alt="GitHub language count" src="https://img.shields.io/github/languages/count/ttair/gameDay?color=%2304D361">
 
   <a href="https://www.instagram.com/gamettair/">
-    <img alt="Made by Rocketseat" src="https://img.shields.io/badge/made%20by-TTAir Research Group-%2304D361">
+    <img alt="Made by TTAir" src="https://img.shields.io/badge/made%20by-TTAir Research Group-%2304D361">
   </a>
 
   <img alt="License" src="https://img.shields.io/badge/license-MIT-%2304D361">
@@ -23,7 +23,18 @@
 </p>
 
 <p align="center">
-  <a href="#sobre-o-evento">Sobre o evento</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#equipe">Nosso Time</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <a href="#-regras">Regras</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <a href="#memo-licença">Licença</a>
 </p>
+
+## :video_game: Sobre o Evento
+
+Crie uma aplicação para armazenar projetos e suas tarefas do zero utilizando [Express](https://expressjs.com/pt-br/).
+
+### Rotas
+
+- `POST /projects`: A rota deve receber `id` e `title` dentro do corpo e cadastrar um novo projeto dentro de um array no seguinte formato: `{ id: "1", title: 'Novo projeto', tasks: [] }`; Certifique-se de enviar tanto o ID quanto o título do projeto no formato string com aspas duplas.
+
+
+https://github.com/ttair/GameDay/wiki/Regras-e-conduta
