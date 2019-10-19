@@ -8,7 +8,7 @@ O range de ip destinado a esta inesquecível jogatina será: **172.29.48.0** com
 
 ## Estrutura de transmissão
 
-Um computador com acesso a internet ficará responsável por lidar com a transmissão ao vivo, **SIM!!** O evento contará com trasmissão ao vivo, uma captura insana de telas colocará todos nossos players ao vivo na Rede, para todos amigos poderem acompanhar.
-O programa utilizado para a transmisssão será o ABS studio.
+Um computador com acesso a internet ficará responsável por lidar com a transmissão ao vivo, **SIM!!** O evento contará com trasmissão ao vivo, uma captura insana de telas colocará todos nossos players ao vivo na Rede, para todos amigos poderem acompanhar.<p>
+O programa utilizado para a transmisssão será o ABS studio.</p>
 
 <a href="https://ibb.co/5xjgWQ4"><img src="https://i.ibb.co/LhgXzTR/tela2.png" alt="tela2" border="0"></a>
