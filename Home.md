@@ -34,7 +34,7 @@
 
 
 
-### :calendar: Data
+### :calendar: Data e Programação
 
 O evento irá ocorrer às 13:30 PM do dia 24/10/2019.Os competidores deverão chegar com 30 minutos antes do horário previsto para realização do check-in e preparativos iniciais.
  
