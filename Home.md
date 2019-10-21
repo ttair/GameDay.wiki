@@ -30,7 +30,8 @@
 
 ## :video_game: Sobre o Evento 
 
-<blockquote align="center">“Monte sua dupla e... BORA JOGAR”!</blockquote>
+<blockquote align="center">1 ° CAMPEONATO DE JOGOS DIGITAIS DO IFS.
+Este campeonato surgiu da ideia de integrar conhecimento e diversão de maneira exclusiva e oferecer ao aluno uma forma de aprendizado mais interativa e muito mais imersiva. “Monte sua dupla e... BORA JOGAR”!</blockquote>
 
 
 
