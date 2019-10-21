@@ -16,6 +16,9 @@ Breno Douglas
 Carlos Vinicius
 
 Lucas Alves
+<h1 align="left">
+    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/lucas%20correta.jpg" width="100px" />
+</h1>
 
 
 
