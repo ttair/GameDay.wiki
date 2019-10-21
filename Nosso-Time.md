@@ -8,6 +8,14 @@ Narrador Gamer - Nathan Cristopher
 Comentarista - Juan Cravo
 
 
+## Equipe Logistica/Network:
+Breno Douglas
+
+Carlos Vinicius
+
+Lucas Alves
+
+
 
 ## Equipe Designer:
 Artes/Vinhetas: Julio
@@ -17,12 +25,6 @@ Laís Meirelles
 
 Ianka
 
-## Equipe Logistica/Network:
-Breno Douglas
-
-Carlos Vinicius
-
-Lucas Alves
 
 ## Equipe Apoio:
 Jussiara
