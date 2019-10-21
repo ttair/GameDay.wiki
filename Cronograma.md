@@ -15,16 +15,17 @@
     <td>  ➢<strong>Recepção</strong>
 
    * Inscrição dos times
+
 * Sorteio dos times</td>
     <td>
-<p></p>8h ás 9h
+<p>8h ás 9h</p>
 
 8h ás 8h20
 
 8h20 ás 8h35
 </td>
     <td>
-1 hora
+<p>1 hora</p>
 
 20 min
 
@@ -39,8 +40,12 @@
     <td> <p> </p>9h
     <p> </p>9h25 ás 9h50</td>
     <td>
-<p></p> 25min<p></p>
-<p>25min</p></td>
+<p>
+</p>
+25min
+<p>
+</p>
+25min</td>
   </tr>  
 
 <tr>
@@ -57,8 +62,12 @@
     <td> <p> </p>10h05 ás 10h30
     <p> </p>10h30 ás 10h55</td>
     <td>
-<p> 25min</p></p>
-<p>25min</p></td>
+<p>
+</p>
+25min
+<p>
+</p>
+25min</td>
  
   </tr>
   <tr>
