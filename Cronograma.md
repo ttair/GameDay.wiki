@@ -13,21 +13,31 @@
   </tr>
   <tr>
     <td>  ➢<strong>Recepção</strong>
- <p> * Inscrição dos times</p>
- * Sorteio dos times</td>
-    <td>8h ás 9h<p>
-    8h ás 8h20</p>
-    8h20 ás 8h35</td>
-    <td>1 hora
-<p>20 min</p>
+
+   * Inscrição dos times
+* Sorteio dos times</td>
+    <td>
+<p></p>8h ás 9h
+
+8h ás 8h20
+
+8h20 ás 8h35
+</td>
+    <td>
+1 hora
+
+20 min
+
 15min</td>
   </tr>
 <tr>
     <td>  ➢<strong>Início dos confrontos (1º fase)</strong>
- <p> * 1º Partida</p>
- * 2º Partida </td>
+
+ * 1º Partida
+
+*  2º Partida </td>
     <td> <p> </p>9h
-    <p> </p>8h20 ás 8h35</td>
+    <p> </p>9h25 ás 9h50</td>
     <td>
 <p></p> 25min<p></p>
 <p>25min</p></td>
@@ -40,8 +50,10 @@
   </tr>
   <tr>
     <td>    ➢<strong>Início dos confrontos(2ª fase)</strong>
-<p> 1ª Partida</p>
-2ª partida</td>
+
+* 1ª Partida
+
+* 2ª partida</td>
     <td> <p> </p>10h05 ás 10h30
     <p> </p>10h30 ás 10h55</td>
     <td>
