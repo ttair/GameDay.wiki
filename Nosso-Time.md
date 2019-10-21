@@ -10,7 +10,7 @@ Comentarista - Juan Cravo
 
 ## Equipe Logistica/Network:
 Breno Douglas
-
+https://raw.githubusercontent.com/ttair/GameDay/master/Design/FB_IMG_15459981229381298.jpg
 Carlos Vinicius
 
 Lucas Alves
