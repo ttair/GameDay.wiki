@@ -9,9 +9,10 @@ Equipe Designe:
 Artes/Vinhetas: Julio
 
 Equipe Marketing:
+Laís Meirelles
+Ianka
 
-
-Equipe Logistica/Network
+Equipe Logistica/Network:
 Breno Douglas
 Carlos Vinicius
 Lucas Alves
