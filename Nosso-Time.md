@@ -1,22 +1,29 @@
-Líder do Projeto - Almerindo Rehem
+## Líder do Projeto 
+ Almerindo Rehem
 
-Equipe Stream:
+## Equipe Stream
+
 Narrador Gamer - Nathan Cristopher
-Comentarista   - ?
+
+Comentarista - Juan Cravo
 
 
-Equipe Designe:
+
+## Equipe Designer:
 Artes/Vinhetas: Julio
 
-Equipe Marketing:
+## Equipe Marketing:
 Laís Meirelles
+
 Ianka
 
-Equipe Logistica/Network:
+## Equipe Logistica/Network:
 Breno Douglas
+
 Carlos Vinicius
+
 Lucas Alves
 
-Equipe Apoio:
+## Equipe Apoio:
 Jussiara
 
