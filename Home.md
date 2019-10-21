@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="#equipe">Nosso Time</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/ttair/GameDay/wiki/Nosso-Time">Nosso Time</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <a href="#-regras">Regras</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <a href="#memo-licença">Licença</a>
 </p>
