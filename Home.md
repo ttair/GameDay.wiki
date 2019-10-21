@@ -37,7 +37,7 @@ Este campeonato surgiu da ideia de integrar conhecimento e diversão de maneira 
 
 ### :calendar: [Clique e Confira a programação detalhada ](https://github.com/ttair/GameDay/wiki/Cronograma-(ainda-editando))
 
-O evento irá ocorrer às 13:30 PM do dia 24/10/2019.Os competidores deverão chegar com 30 minutos antes do horário previsto para realização do check-in e preparativos iniciais.
+O evento irá ocorrer em 2 períodos, pela manhã as atividades iniciarão a partir das 08:00 AM, já à tarde às 13:00 PM, o dia programado para esta competição é o 24/10/2019. Os competidores deverão chegar com 30 minutos antes do horário previsto para realização do check-in e preparativos iniciais.
  
 
 ### :spiral_notepad: Prepare-se! 
@@ -50,16 +50,16 @@ O evento irá ocorrer às 13:30 PM do dia 24/10/2019.Os competidores deverão ch
   * **Derrota** - 0 pontos;
 
 - `Mapas`: Grupo da Campanha Ativa.
-- `Formato`: As equipes serão dividas em dois grupos que serão sorteados pelos organizadores, a equipe que estiver na primeira colocação no seu respectivo grupo irá avançar para a final.
+- `Formato`: As equipes serão divididas em dois grupos que serão sorteados pelos organizadores, a equipe que estiver na primeira colocação no seu respectivo grupo irá avançar para a final.
 
 
 ### :warning: _AVISOS: 
 
-- `Conta na Steam`: Os competidores obrigatoriamente devão ter uma conta em seu nome cadastrada na steam_
-- `Regras de Conduta`: Harmonia e respeito são as palávras chave! Leia as [REGRAS DE CONDUTA](https://github.com/ttair/GameDay/wiki/Regras-e-conduta) 
+- `Conta na Steam`: Os competidores obrigatoriamente deverão ter uma conta em seu nome cadastrada na steam._
+- `Regras de Conduta`: Harmonia e respeito são as palavras chave! Leia as [REGRAS DE CONDUTA](https://github.com/ttair/GameDay/wiki/Regras-e-conduta) 
 
 Ao participar do evento você estará de acordo com as regras estabelecidas! Para colaborar para um EXCELENTE EVENTO Leiam as 
-[REGRAS DE CONDUTA](https://github.com/ttair/GameDay/wiki/Regras-e-conduta) . Ajude-nos a fazer uma festa #bilubiluzinha com fuidez, paz e sem aborrecimentos.
+[REGRAS DE CONDUTA](https://github.com/ttair/GameDay/wiki/Regras-e-conduta) . Ajude-nos a fazer uma festa #bilubiluzinha com fluidez, paz e sem aborrecimentos.
 
 
 
