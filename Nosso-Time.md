@@ -1,5 +1,9 @@
 ## Líder do Projeto 
  Almerindo Rehem
+<h1 align="left">
+    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/alme%20photo.jpg" width="100px" />
+</h1>
+
 
 ## Equipe Stream
 
