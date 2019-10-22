@@ -15,7 +15,7 @@ Comentarista - Juan Cravo
 ## Equipe Logistica/Network:
 Breno Douglas
 <h1 align="left">
-    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/FB_IMG_15459981229381298.jpg" width="100px" />
+    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/FB_IMG_15459981229381298.jpg" width="100" height="130" />
 </h1>
 Carlos Vinicius
 <h1 align="left">
