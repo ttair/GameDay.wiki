@@ -18,6 +18,11 @@ Breno Douglas
     <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/FB_IMG_15459981229381298.jpg" width="100px" />
 </h1>
 Carlos Vinicius
+<h1 align="left">
+    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/carlos%20foto.jpg" width="104px" />
+</h1>
+
+
 
 Lucas Alves
 <h1 align="left">
