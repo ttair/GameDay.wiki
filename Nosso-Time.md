@@ -19,7 +19,7 @@ Breno Douglas
 </h1>
 Carlos Vinicius
 <h1 align="left">
-    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/carlos%20foto.jpg" width="104px" />
+    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/carlos%20foto.jpg"  width="100" height="120"/>
 </h1>
 
 
