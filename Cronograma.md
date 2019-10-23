@@ -2,7 +2,7 @@
 
 
 
-<h2>Manhã</h2>
+<h1>Manhã</h1>
 
 <table>
   <tr>
@@ -88,7 +88,7 @@
 </table>
 
 
-<h2>Tarde</h2>
+<h1>Tarde</h1>
 
 <table>
   <tr>
