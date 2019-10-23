@@ -37,7 +37,7 @@ Este campeonato surgiu da ideia de integrar conhecimento e diversão de maneira 
 
 ### :calendar: [Clique e Confira a programação detalhada ](https://github.com/ttair/GameDay/wiki/Cronograma)
 
-O evento irá ocorrer em 2 períodos, pela manhã as atividades iniciarão a partir das 08:00 AM, já à tarde às 13:00 PM, o dia programado para esta competição é o 24/10/2019. Os competidores deverão chegar com 30 minutos antes do horário previsto para realização do check-in e preparativos iniciais.
+O evento irá ocorrer em 2 períodos, pela manhã as atividades iniciarão a partir das 08:00 AM, já à tarde às 13:00 PM, o dia programado para esta competição é o 24/10/2019. Os competidores deverão chegar com 30 minutos de antecedência para realização do check-in e preparativos iniciais.
  
 
 ### :spiral_notepad: Prepare-se! 
