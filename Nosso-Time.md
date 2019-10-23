@@ -19,7 +19,7 @@ Breno Douglas
 </h1>
 Carlos Vinicius
 <h1 align="left">
-    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/carlos%20foto.jpg"  width="100" height="120"/>
+    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/carlos%20foto.jpg"  width="108" height="120"/>
 </h1>
 
 
@@ -42,4 +42,7 @@ Ianka
 
 ## Equipe Apoio:
 Jussiara
+<h1 align="left">
+    <img alt="TTAir LGCC" src="https://raw.githubusercontent.com/ttair/GameDay/master/Design/ju%20foto.jpg" width="100" height="136" />
+</h1>
 
