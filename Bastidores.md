@@ -12,6 +12,14 @@ Organização do Campeonato de Game do IFS Socorro
 </ul>
 
 
+<h2>Leaverade para administrar o campeonato</h2>
+<ul>
+  <li> 
+    <span> Utilizar o Leverade ou similar para administrar as partidas do campeonato<stroke>https://leverade.com/pt/tournament/896622/ranking/2362760</span>
+  </li>
+</ul>
+
+
 <h2>Laboratório de Redes do Instituto Federal Campus Socorro</h2>
 <ul>
   <li> 
